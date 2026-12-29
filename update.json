@@ -1,0 +1,36 @@
+{
+  "signature": "aa2eeabb35e74b6ebe3e3535c2150cc9ec34a06c3fae18769782a887f145b682b4e5e425e7514c61e7d9910b4e7ec2498231af3a1dde1116bac392c096dac109",
+  "release": {
+  "version": "4.1.0",
+  "date": "2026-12-30",
+  "program": {
+    "url": "https://github.com/Yume-Studio-Official/yume-updates/releases/download/v4.1.0/yume-4.1.0.exe.gz",
+    "size": 12190071,
+    "sha256": "af743b4a912966da8bc58a74943598a25fd48e1dbb19ae1a58b0a8bfc45d4dc7"
+  },
+  "setup": {
+    "url": "https://github.com/Yume-Studio-Official/yume-updates/releases/download/v4.1.0/Yume-Setup-4.1.0.exe",
+    "size": 60285062,
+    "sha256": "3c25e64677ec172bad4ad37cd5b488e0a006adfcc29e71278df759a8d8b4d272"
+  },
+  "player": "9080d466572d3df0a239971fff70738bb56b278b31388a7f475f3707b5a0e395",
+  "changes": {
+    "added": [
+      "Yume updates itself. It checks when it starts, downloads in the background, and one click restarts it.",
+      "Mini player: shrink the video to a small window that stays on top.",
+      "Playback speed from 0.75x to 2.0x.",
+      "Volume up to 150% for quiet episodes.",
+      "Size, height and delay for subtitles that aren't part of the picture.",
+      "Episode titles and summaries, with a badge on filler episodes. You can skip filler or hide spoilers in Settings.",
+      "Back up your library to a file and restore it."
+    ],
+    "improved": [
+      "A cleaner look for the buttons on Home, with animated icons.",
+      "The player uses about a third less memory."
+    ],
+    "fixed": [
+      "Screenshots go to Downloads if Windows blocks Pictures."
+    ]
+  }
+}
+}
