@@ -16,8 +16,10 @@ The checksums of all files are in [SHA256SUMS.txt](SHA256SUMS.txt).
 - Yume doesn't host any videos. It looks them up on websites that have nothing to do with
   Yume. Whether you may watch something there depends on the law where you live. Please
   support the official releases of what you enjoy.
-- Your library and settings stay on your computer. There are no accounts, ads or tracking.
-- Yume isn't connected to AniList, MyAnimeList, mpv or any studio or streaming service.
+- You need a free Yume account. It keeps your library the same on all of your devices. Others
+  only see what you choose to show, and you can delete everything at any time. There are no
+  ads and no tracking.
+- Yume isn't connected to the catalog its details come from, MyAnimeList, mpv or any studio or streaming service.
 
 ## What's in this repository
 
