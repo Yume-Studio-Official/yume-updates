@@ -1,37 +1,34 @@
 {
-  "signature": "1280a89c11667deb4654e897930fb94cc81d7a649e6d9634f1a913c859d1bd7372ae7502fc3075f80b864acda763844d0a4f1a3959d980212f12bda239297903",
+  "signature": "930b1e18f52677dcfd506414c8040d9a880ba59d1edb9e61be9b0e2cb1bc917c4a1c4dbfaa2a5cbcfa8a6ebf47a1e3dae34403b9cacc5b42299a1878516ce702",
   "release": {
-  "version": "4.2.0",
+  "version": "5.0.0",
   "date": "2027-01-01",
   "program": {
-    "url": "https://github.com/Yume-Studio-Official/yume-updates/releases/download/v4.2.0/yume-4.2.0.exe.gz",
-    "size": 12601984,
-    "sha256": "940e55981353f4082087282c0d70e7c4469f14cb4eb347ad84de15942454505c"
+    "url": "https://github.com/Yume-Studio-Official/yume-updates/releases/download/v5.0.0/yume-5.0.0.exe.gz",
+    "size": 13354246,
+    "sha256": "47e3206b9a40dacfae6af793c5fdac70b04b43a5ad8fc4eda799d88e1a289fa6"
   },
   "setup": {
-    "url": "https://github.com/Yume-Studio-Official/yume-updates/releases/download/v4.2.0/Yume-Setup-4.2.0.exe",
-    "size": 61742726,
-    "sha256": "8b6d7d13cd23a3cda5cb9a0bdef7baf8af0f53f0409dd96bc1ddaad03559bff5"
+    "url": "https://github.com/Yume-Studio-Official/yume-updates/releases/download/v5.0.0/Yume-Setup-5.0.0.exe",
+    "size": 64377990,
+    "sha256": "1178890e5c7fc0f4e04e258c37da5042115a6fb9abcf3bba0c1363b864133b1a"
   },
   "player": "9080d466572d3df0a239971fff70738bb56b278b31388a7f475f3707b5a0e395",
   "changes": {
     "added": [
-      "Notifications on your desktop, in the same glass as Yume. Choose the corner, the sound and how long they stay.",
-      "Reminders: right-click a series, or open its page, to be told when it's time to watch. Once, daily or weekly, while Yume is running.",
-      "Up Next: line up episodes from different series, and they play one after another.",
-      "The media keys on your keyboard work, and Windows shows what's playing.",
-      "18+ titles can be shown in Settings, with a badge and blurred covers. They're off unless you turn them on.",
-      "A limit for the space that saved covers and lists take."
+      "A Yume account. Your library, progress, notes and reminders are the same on every PC, and everything keeps working offline.",
+      "Yume on the web: look through your library, add something new or share your profile from any browser.",
+      "Two-factor sign-in, a list of the devices you're signed in on, and a privacy setting for everything others could see.",
+      "Achievements from bronze to platinum. Pin your favorites to your profile.",
+      "Watch streaks, with a freeze every week that covers a day off.",
+      "Leaderboards for watch time, completed series, achievements and streaks. You're only on them if you join.",
+      "Your library in the sidebar, with search, pins and favorites.",
+      "Report a bug from the title bar, with a screenshot or a short video."
     ],
     "improved": [
-      "A new tray menu in glass, with the current episode and its controls.",
-      "Covers appear more than twice as fast when Yume starts.",
-      "Yume uses far less of your processor while it's minimized."
-    ],
-    "fixed": [
-      "A cover that couldn't be loaded is tried again instead of staying blank.",
-      "Uninstalling with your library and settings now also removes older copies of your library.",
-      "After a full security check, there are stricter limits on everything that comes from the internet or a file."
+      "The tray menu is smaller and opens right above its icon.",
+      "Every message is a notification on your desktop now, with a light that runs around its edge.",
+      "A new look for the settings."
     ]
   }
 }
